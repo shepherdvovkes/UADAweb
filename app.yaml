@@ -1,0 +1,15 @@
+runtime: python39
+
+handlers:
+- url: /
+  static_files: index.html
+  upload: index.html
+- url: /about.html
+  static_files: about.html
+  upload: about.html
+- url: /animated-background.js
+  static_files: animated-background.js
+  upload: animated-background.js
+- url: /(.*)
+  static_files: \1
+  upload: .
